@@ -17,7 +17,11 @@ author_profile: true
   </a>
 </p>
 
-<span style="background-color: yellow; color: black;">Deep-MOTIFs</span> is a deep learning framework to integrate multi-omics data for predicting risk genes not only for autism, but also for other traits and diseases as long as multi-omics data are available. It is a Bayesian-guided positive-unlabeled deep learning framework for multi-omics integration that combines genetic, transcriptomic, and protein-interaction evidence for genome-wide ASD risk-gene prioritization. 
+Multi-omics integration is challenging because the input data can come in different formats, e.g. genetic variants, gene expression transcriptome data, and so on. More importantly, these data are not independent. In this work, we propose a deep learning framework,<span style="background-color: yellow; color: black;">Deep-MOTIFs</span> to integrate multi-omics data in the context of autism risk gene prediction, but also appliable to other traits and diseases as long as multi-omics data are available. 
+
+
+
+It is a Bayesian-guided positive-unlabeled deep learning framework for multi-omics integration that combines genetic, transcriptomic, and protein-interaction evidence for genome-wide ASD risk-gene prioritization. 
 
 
 **Reference paper**: Shengtong Han, Di Wang, Wenhui Sheng, Nathanael Chu, Integrating multi-omics data through deep learning with applications to autism risk gene prioritization, Briefings in Bioinformatics, Volume 27, Issue 5, September 2026, bbag588, https://doi.org/10.1093/bib/bbag588. 
