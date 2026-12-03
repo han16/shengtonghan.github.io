@@ -39,3 +39,19 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+
+/* --- Custom layout overrides --- */
+@media (min-width: 80em) {
+  .archive,
+  .page {
+    width: calc(100% - 220px);
+    padding-right: 0;
+  }
+}
+
+#main,
+.masthead__inner-wrap,
+.page__footer footer {
+  max-width: 1440px;
+}
