@@ -43,15 +43,17 @@
 
 /* --- Custom layout overrides --- */
 @media (min-width: 80em) {
-  .archive,
-  .page {
-    width: calc(100% - 220px);
-    padding-right: 0;
+  #main .archive,
+  #main .page {
+    width: calc(100% - 220px) !important;
+    max-width: calc(100% - 220px) !important;
+    float: right !important;
+    padding-right: 0 !important;
   }
 }
 
 #main,
 .masthead__inner-wrap,
 .page__footer footer {
-  max-width: 1440px;
+  max-width: 1440px !important;
 }
