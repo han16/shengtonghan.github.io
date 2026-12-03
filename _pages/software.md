@@ -17,11 +17,8 @@ author_profile: true
   </a>
 </p>
 
-Multi-omics integration is challenging because the input data can come in different formats, e.g. genetic variants, gene expression transcriptome data, and so on. More importantly, these data are not independent. In this work, we propose a deep learning framework,<span style="background-color: yellow; color: black;">Deep-MOTIFs</span> to integrate multi-omics data in the context of autism risk gene prediction, but also appliable to other traits and diseases as long as multi-omics data are available. 
-
-
-
-It is a Bayesian-guided positive-unlabeled deep learning framework for multi-omics integration that combines genetic, transcriptomic, and protein-interaction evidence for genome-wide ASD risk-gene prioritization. 
+Multi-omics integration is challenging because the input data can come in different formats, e.g. genetic variants, gene expression transcriptome data, and so on. More importantly, these data are not independent. In this work, we propose a deep learning framework, <span style="background-color: yellow; color: black;">Deep-MOTIFs</span> to integrate multi-omics data in the context of autism risk gene prediction, but also appliable to other traits and diseases as long as multi-omics data are available. The basic idea is that when train Deep-MOTIFs, curated SFARI ASD genes were used as positive labels. Which genes could be used as negative labels? Many approaches used a subset of the rest of gene as negative labels, but these genes could be risk genes to be discovered, therefore, we used non-risk genes in other studies only as weak reference labels for empirical-prior calibration and the remaining genome-wide genes as unlabeled candidates that may contain undiscovered ASD risk genes.  This kind of label structure forms the core idea of Bayesian-guided positive-unlabeled formulation of Deep-MOTIFs. 
+ 
 
 
 **Reference paper**: Shengtong Han, Di Wang, Wenhui Sheng, Nathanael Chu, Integrating multi-omics data through deep learning with applications to autism risk gene prioritization, Briefings in Bioinformatics, Volume 27, Issue 5, September 2026, bbag588, https://doi.org/10.1093/bib/bbag588. 
