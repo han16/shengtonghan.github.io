@@ -42,18 +42,34 @@
 
 
 /* --- Custom layout overrides --- */
-@media (min-width: 80em) {
-  #main .archive,
-  #main .page {
-    width: calc(100% - 220px) !important;
-    max-width: calc(100% - 220px) !important;
-    float: right !important;
-    padding-right: 0 !important;
-  }
-}
-
 #main,
 .masthead__inner-wrap,
 .page__footer footer {
   max-width: 1440px !important;
+}
+
+@media (min-width: 80em) {
+  #main {
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 24px;
+  }
+
+  #main .sidebar {
+    float: none !important;
+    width: 220px !important;
+    flex: 0 0 220px !important;
+    margin-bottom: 0 !important;
+  }
+
+  #main .archive,
+  #main .page {
+    float: none !important;
+    clear: none !important;
+    width: auto !important;
+    max-width: none !important;
+    flex: 1 1 auto !important;
+    margin-top: 0 !important;
+    padding-right: 0 !important;
+  }
 }
