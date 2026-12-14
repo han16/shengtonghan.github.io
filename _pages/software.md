@@ -33,10 +33,10 @@ Multi-omics integration is challenging because the input data can come in differ
   </a>
 </p>
 
-<span style="background-color: yellow; color: black;"> MIRAGE </span> is a new Bayesian statistical method for rare variant (RV) association testing that better accounts for heterogeneity of variant effects within a gene using external functional annotations. It partitions variants into disjoint groups and variants with similar effect size are assigned into one group. MIRAGE estimates the effet size of every group and calculates the likelihood of a gene that is a risk gene by Bayes factor. Summary statistics, i.e. total number of variants in cases and controls, rather than individual level variant information  at every single genomic locus are required as input. The samples need to be matched between cases and controls.   [[read more]](https://xinhe-lab.github.io/mirage/index.html). 
+Many computational methods exist for rare variant association test and require the collapsing of rare variants to boost the statistical power. Without knowing the effect size and directionality, variant collapsing can be problematic, in particular when very few variants （e.g. one or two variants） are true risk variants.   <span style="background-color: yellow; color: black;"> MIRAGE </span> is proposed to aggregate the association evidence of every single variant, completely removing the need of variant collapsing. In addition, total allele counts （summary numbers) across all individuals at every single locus are required as input (no individual level genotype data needed as for many other approaches), that makes it more applicable to many published dataset with only total variants count.  [[read more]](https://xinhe-lab.github.io/mirage/index.html). 
 
 
-**[MIRAGE_v2](https://github.com/shan-team/mirageV2) is an updated version of MIRAGE that optimized the algorithm that run much faster.** 
+**[MIRAGE_v2](https://github.com/shan-team/mirageV2) is an updated version of MIRAGE that optimized the algorithm and runs much faster.** 
 
 **Reference paper**: Han S, Sun X, Sloofman L ...
 [MIRAGE: A Bayesian statistical method for gene-level rare-variant analysis incorporating functional annotations](https://www.cell.com/ajhg/fulltext/S0002-9297(25)00438-0). 
