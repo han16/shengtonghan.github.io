@@ -21,6 +21,20 @@ We are interested in studying the disease pathology of autism, schizophrenia, ca
 <hr style="height:2px; border-width:0; color:blue; background-color:blue">
 
 
+
+<div style="font-size: 1em;">
+    <b>25.</b>  <b>Shengtong Han*</b>, Di Wang, Wenhui Sheng, <u> Nathanael Chu</u>, 
+    <a href="https://doi.org/10.1093/bib/bbag588" target="_blank" rel="noopener">Integrating multi-omics data through deep learning with applications to autism risk gene prioritization</a>. 
+    <i>Briefings in Bioinformatics</i> 2026,bbag588. 
+<a href="https://github.com/shan-team/Deep-MOTIFs" target="_blank" rel="noopener">[paper code]</a>. 
+    
+  </div>
+
+
+
+
+
+
 <div style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 30px;">
 
   <!-- Left: Paper text -->
