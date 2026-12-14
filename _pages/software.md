@@ -38,8 +38,8 @@ Multi-omics integration is challenging because the input data can come in differ
 
 **[MIRAGE_v2](https://github.com/shan-team/mirageV2) is an updated version of MIRAGE that optimized the algorithm that run much faster.** 
 
-**reference paper**: Han S, Sun X, Sloofman L ...
-MIRAGE: A Bayesian statistical method for gene-level rare-variant analysis incorporating functional annotations
+**Reference paper**: Han S, Sun X, Sloofman L ...
+[MIRAGE: A Bayesian statistical method for gene-level rare-variant analysis incorporating functional annotations](https://www.cell.com/ajhg/fulltext/S0002-9297(25)00438-0). 
 The American Journal of Human Genetics, 2025; 113, 168-183. 
 
 
